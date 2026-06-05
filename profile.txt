@@ -1,0 +1,7 @@
+Name: Ayodele Olurinde
+
+Age: 18
+
+Country: Nigeria
+
+Favorite Programming Language: Linux
